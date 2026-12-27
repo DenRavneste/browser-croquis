@@ -2,6 +2,7 @@
     box-sizing: border-box;
     margin: 0;
     padding: 0;
+    background-color: bisque;
 }
 
 img {
@@ -16,8 +17,9 @@ body {
 }
 
 button {
-    padding: 3px;
-    border-radius: 5px;
+    padding: 3px 5px 3px 5px;
+    background-color: #535C39;
+    color: #E7FF9E;
 }
 
 .header,
@@ -35,13 +37,13 @@ button {
 .container {
     flex: 1;
     display: flex;
-    border: 1rem solid;
+    border: 1rem solid #7E8C54;
 }
 
 .main-content {
     padding: 1rem;
-    border-left: 1rem solid;
-    border-right: 1rem solid;
+    border-left: 1rem solid #7E8C54;
+    border-right: 1rem solid #7E8C54;
     flex: 1;
 }
 
