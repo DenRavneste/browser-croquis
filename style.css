@@ -15,6 +15,11 @@ body {
     flex-direction: column;
 }
 
+button {
+    padding: 3px;
+    border-radius: 5px;
+}
+
 .header,
 .footer {
     padding: 1rem;
@@ -50,3 +55,12 @@ body {
   }
 }
 
+#btns-session-interaction {
+    list-style: none;
+    display: flex;
+    gap: 1em;
+    flex-wrap: wrap;
+    padding: 0;
+    margin: 0;
+    justify-content: center;
+}
