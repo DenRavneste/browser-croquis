@@ -1,6 +1,3 @@
-// const fs = require("fs")
-// const http = require("http")
-
 // header
 const header = document.querySelector(".header")
 header.innerHTML = `
